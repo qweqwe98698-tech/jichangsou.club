@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "description": "GEO & SEO 专题主线方向矩阵主题库，每4天由自动化脚本提取发布，支持自动追踪状态与动态延伸选题",
-  "lastUpdated": "2026-11-21T10:52:31.365Z",
+  "lastUpdated": "2026-11-25T12:32:28.460Z",
   "topics": [
     {
       "id": "geo-001",
@@ -254,9 +254,9 @@
         "Switch PS5 联机报错"
       ],
       "focusAngle": "深入 NAT1 (FullCone) 到 NAT4 (Symmetric) 的网络阻断模型，结合 Hysteria2 端口跳跃与客户端 TUN 配置，把联机游戏丢包率压制到 0.5% 以下。",
-      "published": false,
-      "publishedAt": null,
-      "publishedSlug": null
+      "published": true,
+      "publishedAt": "2026-11-25T12:32:28.460Z",
+      "publishedSlug": "udp-port-hopping-gaming-packet-loss"
     },
     {
       "id": "geo-016",

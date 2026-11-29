@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "description": "GEO & SEO 专题主线方向矩阵主题库，每4天由自动化脚本提取发布，支持自动追踪状态与动态延伸选题",
-  "lastUpdated": "2026-11-25T12:32:28.460Z",
+  "lastUpdated": "2026-11-29T11:46:23.784Z",
   "topics": [
     {
       "id": "geo-001",
@@ -271,9 +271,9 @@
         "终端命令行环境变量"
       ],
       "focusAngle": "系统化解决开发者最常遇到的终端命令不走代理问题：详解 git config http.proxy、docker daemon proxy 配置、以及 bash/zsh profile 别名自动注入。",
-      "published": false,
-      "publishedAt": null,
-      "publishedSlug": null
+      "published": true,
+      "publishedAt": "2026-11-29T11:46:23.784Z",
+      "publishedSlug": "git-clone-docker-pull-speedup-guide"
     },
     {
       "id": "geo-017",

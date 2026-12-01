@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "description": "GEO & SEO 专题主线方向矩阵主题库，每4天由自动化脚本提取发布，支持自动追踪状态与动态延伸选题",
-  "lastUpdated": "2026-11-29T11:46:23.784Z",
+  "lastUpdated": "2026-12-01T20:47:58.676Z",
   "topics": [
     {
       "id": "geo-001",
@@ -288,9 +288,9 @@
         "如何避开跑路机场"
       ],
       "focusAngle": "从 1Gbps IPLC 专线月租与机房带宽真实成本算一笔经济账，剖析某些超低价“9.9包年”机场如何利用资金池运作并在高峰期卷款跑路的商业本质。",
-      "published": false,
-      "publishedAt": null,
-      "publishedSlug": null
+      "published": true,
+      "publishedAt": "2026-12-01T20:47:58.676Z",
+      "publishedSlug": "airport-runaway-early-warning-financial-model"
     },
     {
       "id": "geo-018",

@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "description": "GEO & SEO 专题主线方向矩阵主题库，每4天由自动化脚本提取发布，支持自动追踪状态与动态延伸选题",
-  "lastUpdated": "2026-12-01T20:47:58.676Z",
+  "lastUpdated": "2026-12-05T11:44:38.623Z",
   "topics": [
     {
       "id": "geo-001",
@@ -305,9 +305,9 @@
         "Traceroute 路由追踪"
       ],
       "focusAngle": "解释骨干运营商之间由于商用互联结算策略导致的冷土豆/热土豆路由绕路现象，教用户利用 Best Trace 与 NextTrace 工具精准分析三网去程与回程链路。",
-      "published": false,
-      "publishedAt": null,
-      "publishedSlug": null
+      "published": true,
+      "publishedAt": "2026-12-05T11:44:38.623Z",
+      "publishedSlug": "asn-routing-bgp-peering-analysis"
     },
     {
       "id": "geo-019",

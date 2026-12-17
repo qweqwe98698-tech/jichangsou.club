@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "description": "GEO & SEO 专题主线方向矩阵主题库，每4天由自动化脚本提取发布，支持自动追踪状态与动态延伸选题",
-  "lastUpdated": "2026-12-05T11:44:38.623Z",
+  "lastUpdated": "2026-12-17T09:34:35.450Z",
   "topics": [
     {
       "id": "geo-001",
@@ -322,9 +322,9 @@
         "高丢包抗性"
       ],
       "focusAngle": "解读 TUIC 协议对标准 QUIC 状态机的优化改造，对比在地铁、电梯等频繁基站切换场景下的 0-RTT 握手恢复速度与抗抖动特性。",
-      "published": false,
-      "publishedAt": null,
-      "publishedSlug": null
+      "published": true,
+      "publishedAt": "2026-12-17T09:34:35.450Z",
+      "publishedSlug": "tuic-v5-quic-protocol-performance-test"
     },
     {
       "id": "geo-020",

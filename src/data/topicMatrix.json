@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "description": "GEO & SEO 专题主线方向矩阵主题库，每4天由自动化脚本提取发布，支持自动追踪状态与动态延伸选题",
-  "lastUpdated": "2026-12-17T09:34:35.450Z",
+  "lastUpdated": "2026-12-21T10:22:33.419Z",
   "topics": [
     {
       "id": "geo-001",
@@ -339,9 +339,9 @@
         "定时更新规则集"
       ],
       "focusAngle": "分享一套面向 macOS 与 iOS 的优雅规则维护哲学：避免冗余数万条杂乱规则导致内存暴涨，讲解如何用轻量级规则集与 DOMAIN-SUFFIX 做到高效智能分流。",
-      "published": false,
-      "publishedAt": null,
-      "publishedSlug": null
+      "published": true,
+      "publishedAt": "2026-12-21T10:22:33.419Z",
+      "publishedSlug": "macos-ios-surge-smart-ruleset-maintenance"
     },
     {
       "id": "geo-021",

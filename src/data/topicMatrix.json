@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "description": "GEO & SEO 专题主线方向矩阵主题库，每4天由自动化脚本提取发布，支持自动追踪状态与动态延伸选题",
-  "lastUpdated": "2026-12-21T10:22:33.419Z",
+  "lastUpdated": "2026-12-25T10:10:46.210Z",
   "topics": [
     {
       "id": "geo-001",
@@ -356,9 +356,9 @@
         "对抗域名阻断"
       ],
       "focusAngle": "拆解从 ESNI 演进至 ECH 的技术演进历程，分析客户端与权威 DNS 如何通过 HTTPS RR 记录交换公钥，从而把客户端握手 SNI 彻底加密的防嗅探机制。",
-      "published": false,
-      "publishedAt": null,
-      "publishedSlug": null
+      "published": true,
+      "publishedAt": "2026-12-25T10:10:46.210Z",
+      "publishedSlug": "tls-1-3-ech-encrypted-sni-deployment"
     },
     {
       "id": "geo-022",

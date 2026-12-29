@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "description": "GEO & SEO 专题主线方向矩阵主题库，每4天由自动化脚本提取发布，支持自动追踪状态与动态延伸选题",
-  "lastUpdated": "2026-12-25T10:10:46.210Z",
+  "lastUpdated": "2026-12-29T10:43:17.792Z",
   "topics": [
     {
       "id": "geo-001",
@@ -373,9 +373,9 @@
         "云服务器远程开发"
       ],
       "focusAngle": "面向跨国 DevOps 工程师，排查 SSH 会话遭遇跨境公网随机 RST 丢包卡死的痛点，提供 ClientAliveInterval 参数设置、ProxyCommand 配合以及 Mosh UDP 漫游实战。",
-      "published": false,
-      "publishedAt": null,
-      "publishedSlug": null
+      "published": true,
+      "publishedAt": "2026-12-29T10:43:17.792Z",
+      "publishedSlug": "cross-border-ssh-tunnel-mosh-keepalive"
     },
     {
       "id": "geo-023",

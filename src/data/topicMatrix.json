@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "description": "GEO & SEO 专题主线方向矩阵主题库，每4天由自动化脚本提取发布，支持自动追踪状态与动态延伸选题",
-  "lastUpdated": "2026-12-29T10:43:17.792Z",
+  "lastUpdated": "2027-01-01T10:53:38.786Z",
   "topics": [
     {
       "id": "geo-001",
@@ -390,9 +390,9 @@
         "代理转发延迟测试"
       ],
       "focusAngle": "讲解前置入口节点与境外落地节点的链式组合原理，既能利用国内专线实现低延迟过境，又能借用海外住宅落地机隐藏访问痕迹，平衡安全与速度。",
-      "published": false,
-      "publishedAt": null,
-      "publishedSlug": null
+      "published": true,
+      "publishedAt": "2027-01-01T10:53:38.786Z",
+      "publishedSlug": "multihop-chain-proxy-privacy-security"
     },
     {
       "id": "geo-024",
